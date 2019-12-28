@@ -1,0 +1,1 @@
+Welcome to the developer API section of AdvancedScoreboards. 
